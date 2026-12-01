@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { ArrowUpRight, ArrowRight, AudioLines, BarChart3, ChevronDown, CircleCheck, CloudUpload, Disc3, DollarSign, Globe2, Headphones, LayoutDashboard, Menu, Music2, Play, Plus, Radio, Settings2, ShieldCheck, Sparkles, TrendingUp, Users, X } from 'lucide-react';
+import { ArrowUpRight, ArrowRight, AudioLines, BarChart3, CircleCheck, CloudUpload, Disc3, DollarSign, Globe2, Headphones, LayoutDashboard, Menu, Music2, Play, Plus, Radio, Settings2, ShieldCheck, Sparkles, TrendingUp, Users, X } from 'lucide-react';
 
 type Page = 'home' | 'dashboard' | 'releases' | 'analytics' | 'admin';
 type Release = { id: string; title: string; artist: string; genre: string; date: string; status: 'Draft' | 'Pending review' | 'Approved'; };
